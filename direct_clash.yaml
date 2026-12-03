@@ -1,4 +1,4 @@
-# 自动生成于 2026-12-02 00:49:26 UTC
+# 自动生成于 2026-12-03 05:59:13 UTC
 # 上游来源: v2fly/domain-list-community + 自定义规则
 # 类型: 直连规则（中国域名直连）
 payload:
@@ -27254,6 +27254,7 @@ payload:
   - "+.gdolai.com"
   - "+.gdou.com"
   - "+.gdpace.com"
+  - "+.gdpass.com"
   - "+.gdpcdz.com"
   - "+.gdpdd.com"
   - "+.gdpengquan.com"
@@ -32297,6 +32298,7 @@ payload:
   - "+.gzmpc.com"
   - "+.gzmri.com"
   - "+.gzmstech.com"
+  - "+.gzmtr.cc"
   - "+.gzmtr.com"
   - "+.gzmtrticket.com"
   - "+.gzmylike.com"
@@ -50000,6 +50002,4 @@ payload:
   - "+.leaforbook.com"
   - "+.leaftools.net"
   - "+.leafword.com"
-  - "+.leagcard.com"
-  - "+.leagpoint.com"
-# 共 101116 条规则（仅导出前50000条）
+# 共 101120 条规则（仅导出前50000条）
