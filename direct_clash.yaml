@@ -1,4 +1,4 @@
-# 自动生成于 2026-12-19 11:17:52 UTC
+# 自动生成于 2026-12-20 11:26:50 UTC
 # 上游来源: v2fly/domain-list-community + 自定义规则
 # 类型: 直连规则（中国域名直连）
 payload:
@@ -24531,6 +24531,7 @@ payload:
   - "+.flash8.net"
   - "+.flash8f.com"
   - "+.flashcat.cloud"
+  - "+.flashduty.com"
   - "+.flashgame163.com"
   - "+.flashgene.com"
   - "+.flashkrypton.com"
@@ -50001,5 +50002,4 @@ payload:
   - "+.lightalk.com"
   - "+.lightalk.me"
   - "+.lightblue.net"
-  - "+.lightbox.games"
-# 共 99724 条规则（仅导出前50000条）
+# 共 99725 条规则（仅导出前50000条）
